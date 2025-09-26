@@ -1,0 +1,45 @@
+/* Question 1: Change the global font on the <html> element */
+html {
+  font-family: "Comic Sans MS", "Comic Sans", Arial, sans-serif;
+}
+
+/* Question 2: Make only headings use Papyrus and purple */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Papyrus, fantasy;
+  color: purple;
+}
+
+/* Question 3: Horizontal Navigation Bar styles
+   We target the UL used above as a nav. */
+ul.nav {
+  list-style: none;      /* Hide bullets */
+  margin: 0;             /* Reset default margin */
+  padding: 0;            /* Reset default padding */
+  background: gray;      /* Gray background */
+}
+
+ul.nav li {
+  display: inline-block; /* Horizontal flow */
+  margin: 0;             /* Remove default margins (safety) */
+  padding: 0;            /* Remove default padding (safety) */
+}
+
+ul.nav li a {
+  display: inline-block; /* Ensures padding applies nicely */
+  padding: 16px;         /* 16px of space around each link */
+  text-decoration: none; /* No underline */
+  color: black;          /* Black link text */
+}
+
+/* Question 4: Hover effect on links */
+ul.nav li a:hover {
+  background: #AAA;      /* Hover background */
+}
+
+/* Question 5: Footer formatting */
+footer {
+  background: #DDD;
+  color: #555;
+  text-align: center;
+  padding: 16px;
+}
